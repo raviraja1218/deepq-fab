@@ -1,0 +1,1 @@
+run_id,table_name,ic_A,ic_uA,rn_ohm,icrn_product,ic_peak,data_points,temperature,magnetic_field,gate_voltage,delta_meV,qubit_freq_GHz,current_noise,voltage_noise,gamma_1_Hz,gamma_phi_Hz,junction_type_Josephson Junction,junction_type_Ohmic/Normal

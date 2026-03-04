@@ -1,0 +1,48 @@
+training:
+  epochs: 2000  # Full training
+  learning_rate: 0.001  # Increased from 0.0001
+  batch_size: 2
+  early_stopping_patience: 500
+  gradient_clip: 1.0
+  checkpoint_frequency: 200
+  
+  scheduler:
+    type: OneCycleLR
+    max_lr: 0.001
+    pct_start: 0.3
+    anneal_strategy: cos
+    div_factor: 25.0
+    final_div_factor: 1000.0
+
+loss_weights:
+  alpha: 0.001
+  beta: 0.01
+  gamma: 1.0
+
+architecture:
+  input_dim: 5
+  hidden_dim: 512  # Increased from 256
+  num_layers: 4    # Increased from 3
+  output_dim: 160
+  omega_0: 30.0
+
+physics:
+  dt: 0.2  # Smaller than debug (0.5), larger than original (0.1)
+  total_time: 100.0  # Back to full time
+  target_gate: X
+
+data:
+  h5_path: results/processed_data/phase2_training_data.h5
+  csv_path: results/processed_data/critical_currents_classified.csv
+  train_ratio: 0.6
+  val_ratio: 0.2
+  seed: 42
+
+logging:
+  log_dir: logs/training
+  save_checkpoints: true
+  print_frequency: 50
+  plot_frequency: 200
+
+device: cuda
+mixed_precision: false  # Keep off for stability

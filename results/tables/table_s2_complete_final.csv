@@ -1,0 +1,8 @@
+Metric,DRAG,QPINN
+Single-qubit gate fidelity (%),99.89,99.77
+Two-qubit gate fidelity (%),79.37,79.37
+Max leakage P₂ (%),3.92,0.24
+Average leakage (%),1.96,0.12
+Monte Carlo mean (%),58.85,69.24
+Monte Carlo std (%),37.7,31.05
+Simulation time (s),7.2,7.6

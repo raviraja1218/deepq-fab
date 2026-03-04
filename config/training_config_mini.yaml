@@ -1,0 +1,47 @@
+training:
+  epochs: 5
+  learning_rate: 0.0001
+  batch_size: 1
+  early_stopping_patience: 50
+  gradient_clip: 1.0
+  checkpoint_frequency: 5
+  
+  # Added scheduler
+  scheduler:
+    type: CosineAnnealingWarmRestarts
+    T_0: 5
+    T_mult: 1
+    eta_min: 0.00001
+
+loss_weights:
+  alpha: 0.1
+  beta: 1.0
+  gamma: 10.0
+
+architecture:
+  input_dim: 5
+  hidden_dim: 128
+  num_layers: 2
+  output_dim: 160
+  omega_0: 30.0
+
+physics:
+  dt: 1.0
+  total_time: 20.0
+  target_gate: X
+
+data:
+  h5_path: results/processed_data/phase2_training_data.h5
+  csv_path: results/processed_data/critical_currents_classified.csv
+  train_ratio: 0.6
+  val_ratio: 0.2
+  seed: 42
+
+logging:
+  log_dir: logs/training
+  save_checkpoints: true
+  print_frequency: 1
+  plot_frequency: 5
+
+device: cuda
+mixed_precision: false

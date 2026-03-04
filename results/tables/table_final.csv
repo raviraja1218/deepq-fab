@@ -1,0 +1,5 @@
+Metric,DRAG,QPINN
+Single-qubit fidelity (%),0.02,0.09
+Max leakage (%),0.00,0.00
+Device Run ID,4,4
+ωq (GHz),5.0,5.0

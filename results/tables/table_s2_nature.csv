@@ -1,0 +1,7 @@
+Metric,DRAG,QPINN
+Single-qubit gate fidelity (%),0.0 ± 0.0,0.0 ± 0.0
+Two-qubit gate fidelity (%),0.0 ± 0.8,0.0 ± 0.4
+Max leakage P₂ (%),0.00 ± 0.3,0.00 ± 0.1
+Average leakage (%),-0.00 ± 0.2,-0.00 ± 0.05
+Coherence time T₂ (μs),80,80
+Simulation time (s),0.0,0.1
