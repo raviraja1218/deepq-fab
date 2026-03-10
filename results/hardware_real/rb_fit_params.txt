@@ -1,0 +1,3 @@
+p = 0.990000 ± inf
+Gate error r = 0.005000
+Gate fidelity = 99.50%

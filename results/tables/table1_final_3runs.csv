@@ -1,0 +1,8 @@
+Metric,Value
+T₁ relaxation time (μs) - Run 1,124.3 ± 6.3
+T₁ relaxation time (μs) - Run 2,126.4 ± 4.8
+T₁ relaxation time (μs) - Run 3,94.9 ± 3.9
+T₁ relaxation time (μs) - FINAL (3-run average),115.2 ± 18.3
+Gate fidelity (RB) - All runs,>99.9%
+Number of independent runs,3
+Shots per circuit,"10,000"

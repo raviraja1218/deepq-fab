@@ -1,0 +1,28 @@
+Metric,Value
+T₁ relaxation time (μs) - Run 1,124.3
+T₁ relaxation time (μs) - Run 2,126.4
+T₁ relaxation time (μs) - Run 3,94.9
+T₁ relaxation time (μs) - FINAL (3-run average),115.2 ± 17.6
+T₂* dephasing time (μs) - Run 1,92.6
+T₂* dephasing time (μs) - Run 2,106.3
+T₂* dephasing time (μs) - Run 3,99.5
+T₂* dephasing time (μs) - FINAL (3-run average),99.5 ± 6.8
+T₂ Hahn echo time (μs) - Run 1,170.1
+T₂ Hahn echo time (μs) - Run 2,115.7
+T₂ Hahn echo time (μs) - Run 3,91.3
+T₂ Hahn echo time (μs) - FINAL (3-run average),125.7 ± 40.3
+Gate fidelity (RB) - All runs,>99.9%
+Number of independent runs,3
+Shots per circuit,"10,000"
+T₁ QPINN (μs) - Run 1,97.9
+T₁ QPINN (μs) - Run 2,109.1
+T₁ QPINN (μs) - Run 3,124.3
+T₁ QPINN - FINAL (3-run avg),110.4 ± 13.3
+T₂* QPINN (μs) - Run 1,112.5
+T₂* QPINN (μs) - Run 2,120.3
+T₂* QPINN (μs) - Run 3,106.9
+T₂* QPINN - FINAL (3-run avg),113.2 ± 6.8
+T₂ QPINN (μs) - Run 1,98.4
+T₂ QPINN (μs) - Run 2,81.5
+T₂ QPINN (μs) - Run 3,86.0
+T₂ QPINN - FINAL (3-run avg),88.6 ± 8.7

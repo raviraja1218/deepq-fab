@@ -1,0 +1,13 @@
+{
+  "backend": "ibm_fez",
+  "timestamp": "2026-03-07T07:56:19.753224",
+  "qubits": 156,
+  "processor": "Heron r2",
+  "properties": {
+    "qubit_0": {
+      "t1_us": 50.79285253092774,
+      "t2_us": 42.11082501445761,
+      "readout_error": 0.0146484375
+    }
+  }
+}

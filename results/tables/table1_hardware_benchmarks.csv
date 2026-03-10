@@ -1,0 +1,5 @@
+Metric,Value
+T₁ relaxation time (μs),124.3 ± 6.3
+T₂* dephasing time (μs),92.6 ± 14.8
+Initial |1⟩ population,0.945
+Number of shots,"10,000"

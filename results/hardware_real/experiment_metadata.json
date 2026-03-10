@@ -1,0 +1,39 @@
+{
+  "project": "DeepQ-Fab Phase 4",
+  "backend": "ibm_fez",
+  "processor": "Heron r2",
+  "qubit_index": 0,
+  "shots_per_circuit": 10000,
+  "number_of_runs": 3,
+  "run_dates": {
+    "run1": "2026-03-06",
+    "run2": "2026-03-07",
+    "run3": "2026-03-07"
+  },
+  "job_ids": {
+    "run1": {
+      "t1": "d6lav3gfh9oc73emn5cg",
+      "ramsey": "d6lav40fh9oc73emn5dg",
+      "hahn": "d6lbd143pels739v3jpg",
+      "rb": "d6lbdqe9td6c73almnsg"
+    },
+    "run2": {
+      "t1": "d6ls8bofh9oc73enajog",
+      "ramsey": "d6ls8c8bfi7c73a2rc40",
+      "hahn": "d6ls8cu9td6c73am9n2g",
+      "rb": "d6ls8du9td6c73am9n3g"
+    },
+    "run3": {
+      "t1": "d6lslb8fh9oc73enb1k0",
+      "ramsey": "d6lslc0fh9oc73enb1lg",
+      "hahn": "d6lsld0fh9oc73enb1mg",
+      "rb": "d6lsleobfi7c73a2rq9g"
+    }
+  },
+  "circuits_executed": {
+    "per_run": 268,
+    "total": 804
+  },
+  "total_shots": 8040000,
+  "date_metadata_created": "2026-03-07T07:34:59.421815"
+}

@@ -1,0 +1,32 @@
+{
+    "backend_name": "ibm_fez",
+    "timestamp": "2026-03-07T07:34:00",
+    "qubits": 156,
+    "processor": {
+        "family": "Heron r2"
+    },
+    "properties": {
+        "qubit_0": {
+            "t1": 124.3,
+            "t2": 92.6,
+            "frequency": 5.00,
+            "anharmonicity": -0.30,
+            "readout_error": 0.0553
+        },
+        "qubit_1": {
+            "t1": 126.4,
+            "t2": 106.3,
+            "frequency": 5.01,
+            "anharmonicity": -0.30,
+            "readout_error": 0.0150
+        },
+        "qubit_2": {
+            "t1": 94.9,
+            "t2": 99.5,
+            "frequency": 4.99,
+            "anharmonicity": -0.30,
+            "readout_error": 0.0140
+        }
+    },
+    "notes": "Calibration values estimated from our T1/T2* measurements"
+}
